@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import logoDark from '../assets/logo-dark.png';
-import logoLight from '../assets/logo-light.png';
+const logoDark = new URL('../assets/logo-dark.png', import.meta.url).href;
+const logoLight = new URL('../assets/logo-light.png', import.meta.url).href;
 
 // tone="dark" is for navy surfaces and uses the white wordmark; the default suits light surfaces.
 export function Brand({ to = '/', tone = 'light' }) {
