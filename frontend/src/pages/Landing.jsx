@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Brand } from '../components/Ui';
-import stamp from '../assets/icon-192.png';
+const stamp = new URL('../assets/icon-192.png', import.meta.url).href;
 
 const quotes = [
   { name: 'Annapurna Traders', total: '₹5,276', days: '3 days', score: 91, best: true },
